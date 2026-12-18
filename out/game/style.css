@@ -1,0 +1,74 @@
+/* style.css — the felt table, the cards and the three screens. */
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: Georgia, 'Times New Roman', serif;
+  background: radial-gradient(circle at 50% 32%, #2e7d5b, #14532d 72%);
+  color: #fff;
+  min-height: 100vh;
+}
+.screen { display: none; padding: 18px 12px 30px; }
+.screen.active { display: block; }
+
+/* Title screen */
+#screen-title { text-align: center; padding-top: 60px; }
+#screen-title h1 { font-size: 58px; margin: 8px 0; color: #fde68a; text-shadow: 0 3px 12px #0009; }
+.title-pets { font-size: 54px; }
+.tagline { font-size: 21px; color: #fef3c7; }
+.title-cards { font-size: 40px; letter-spacing: 10px; margin: 18px 0; color: #fff; }
+.howto { max-width: 640px; margin: 0 auto 22px; font-size: 17px; line-height: 1.55; color: #e7f6ee; }
+.big-button {
+  background: #f59e0b; border: 0; border-radius: 999px; padding: 14px 34px;
+  font-size: 20px; font-weight: bold; cursor: pointer; box-shadow: 0 6px 16px #0007;
+}
+.big-button:hover { background: #fbbf24; }
+.keys { color: #bbf7d0; font-size: 14px; }
+
+/* Table screen */
+header { display: flex; justify-content: space-between; align-items: center; padding: 4px 8px; }
+header h1 { margin: 0; font-size: 27px; color: #fde68a; text-shadow: 0 2px 8px #0008; }
+header button {
+  background: #f59e0b; border: 0; border-radius: 999px; padding: 9px 18px; font-weight: bold; cursor: pointer;
+}
+#scorebar { display: flex; gap: 8px; justify-content: center; flex-wrap: wrap; margin: 8px 0; }
+.score-chip { background: #0006; border-radius: 999px; padding: 6px 14px; font-size: 15px; }
+.score-chip.turn { outline: 3px solid #fbbf24; }
+#message { text-align: center; font-size: 19px; min-height: 27px; color: #fef3c7; }
+#opponents { display: flex; justify-content: space-around; padding: 8px 4px; }
+.opponent { text-align: center; background: #0004; border-radius: 16px; padding: 8px 14px; min-width: 130px; }
+.opponent.turn { outline: 3px solid #fbbf24; }
+.opponent .face { font-size: 36px; }
+.backs { letter-spacing: -6px; font-size: 18px; }
+#board {
+  margin: 10px auto; width: min(940px, 96vw); background: #ffffff18;
+  border: 2px solid #fbbf2455; border-radius: 20px; padding: 12px;
+}
+.row { display: flex; align-items: center; gap: 4px; margin: 6px 0; }
+.suit { width: 30px; font-size: 24px; text-align: center; }
+.slot {
+  flex: 1; height: 54px; border: 1.5px dashed #ffffff44; border-radius: 8px;
+  display: flex; align-items: center; justify-content: center; font-size: 16px; background: #0003;
+}
+.slot.filled { background: #fff; color: #111; border-style: solid; font-weight: bold; }
+.red { color: #dc2626 !important; }
+#hint { text-align: center; color: #fde68a; min-height: 23px; font-size: 16px; }
+.your-label { text-align: center; color: #bbf7d0; font-size: 15px; margin-top: 4px; }
+#hand { display: flex; justify-content: center; flex-wrap: wrap; gap: 6px; padding: 12px 8px 10px; }
+.card {
+  width: 60px; height: 86px; background: #fff; color: #111; border-radius: 9px;
+  border: 2px solid #d1d5db; font-size: 20px; font-weight: bold; cursor: pointer;
+  box-shadow: 0 4px 10px #0006; transition: transform .18s ease, box-shadow .18s ease;
+}
+.card small { display: block; font-size: 23px; }
+.card.playable { border-color: #fbbf24; transform: translateY(-10px); box-shadow: 0 0 16px #fbbf24; }
+.card.selected { outline: 3px solid #38bdf8; }
+.card.coverable:hover { border-color: #f87171; transform: translateY(-6px); }
+
+/* End screen */
+#screen-end { text-align: center; padding-top: 70px; }
+#screen-end h1 { font-size: 54px; color: #fde68a; text-shadow: 0 3px 12px #0009; margin-bottom: 6px; }
+#end-subtitle { font-size: 20px; color: #fef3c7; }
+#end-scores {
+  max-width: 460px; margin: 24px auto; background: #0005; border-radius: 18px; padding: 16px 22px;
+}
+.score-row { display: flex; justify-content: space-between; font-size: 18px; padding: 7px 0; }

@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Taiwan Sevens — Hygge Paws Card Game</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<section id="screen-title" class="screen">
+  <div class="title-pets">🐩 🐱 🐾</div>
+  <h1>Taiwan Sevens</h1>
+  <p class="tagline">The classic 排七 card game — build every suit out from its 7!</p>
+  <div class="title-cards">7♠ 7♥ 7♦ 7♣</div>
+  <p class="howto">Each suit grows from its 7 towards A and K. Play a card that touches a row end.
+  No card fits? Cover one face down — its value becomes penalty points. Lowest penalty wins!</p>
+  <button id="start-button" class="big-button">▶ Start Game</button>
+  <p class="keys">Mouse or keyboard: arrow keys choose, Enter plays.</p>
+</section>
+
+<section id="screen-table" class="screen">
+  <header>
+    <h1>🃏 Taiwan Sevens</h1>
+    <button id="new-game-button">New Game</button>
+  </header>
+  <div id="scorebar"></div>
+  <div id="message"></div>
+  <div id="opponents"></div>
+  <div id="board"></div>
+  <div id="hint"></div>
+  <div class="your-label">Your hand — score: lowest penalty wins</div>
+  <div id="hand"></div>
+</section>
+
+<section id="screen-end" class="screen">
+  <h1 id="end-title">🏆 You Win!</h1>
+  <p id="end-subtitle"></p>
+  <div id="end-scores"></div>
+  <button id="again-button" class="big-button">↻ Play Again</button>
+</section>
+
+<script type="module">
+  import { boot } from './src/game.js';
+  boot();
+</script>
+</body>
+</html>
